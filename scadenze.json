@@ -1,82 +1,62 @@
 {
-  "mese": "Novembre 2026",
-  "aggiornato": "2026-11-01",
-  "fonte": "Google Calendar dello Studio (da NT+ Lavoro / NT+ Fisco, EcNews); newsletter NT+ di novembre non ancora disponibile",
+  "mese": "Dicembre 2026",
+  "aggiornato": "2026-12-01",
+  "fonte": "Google Calendar dello Studio (da NT+ Lavoro / NT+ Fisco, EcNews); newsletter NT+ di dicembre non ancora disponibile",
   "voci": [
     {
-      "data": "2026-11-02",
-      "cosa": "Modelli Redditi e IRAP 2026, modello 770/2026 e adesione al Concordato preventivo biennale 2026-2027 (termini del 31 ottobre)",
-      "chi": "Persone fisiche, società e sostituti d'imposta"
-    },
-    {
-      "data": "2026-11-02",
-      "cosa": "Modello IVA TR del III trimestre e comunicazione del regime transfrontaliero di franchigia IVA",
-      "chi": "Titolari di partita IVA"
-    },
-    {
-      "data": "2026-11-02",
-      "cosa": "UNIEMENS: invio della denuncia delle retribuzioni di settembre",
+      "data": "2026-12-01",
+      "cosa": "SIISL: dal 1° dicembre gli sgravi contributivi spettano solo con la posizione pubblicata sulla piattaforma",
       "chi": "Datori di lavoro"
     },
     {
-      "data": "2026-11-02",
-      "cosa": "Pensionati con lavoro autonomo: dichiarazione reddituale INPS per il cumulo (pensioni con decorrenza entro l'anno)",
-      "chi": "Pensionati con redditi da lavoro autonomo"
+      "data": "2026-12-02",
+      "cosa": "Credito d'imposta ZES agricola: conferma degli investimenti",
+      "chi": "Imprese agricole"
     },
     {
-      "data": "2026-11-02",
-      "cosa": "Ires premiale: termine per effettuare gli investimenti rilevanti",
-      "chi": "Imprese"
-    },
-    {
-      "data": "2026-11-10",
-      "cosa": "Voucher Cloud & Cybersecurity: click day per l'invio della domanda su piattaforma Invitalia",
-      "chi": "Imprese"
-    },
-    {
-      "data": "2026-11-16",
-      "cosa": "F24: ritenute su lavoro dipendente e autonomo, contributi INPS dei dipendenti e Gestione separata di ottobre",
-      "chi": "Datori di lavoro e sostituti d'imposta"
-    },
-    {
-      "data": "2026-11-16",
-      "cosa": "Liquidazione e versamento IVA di ottobre (mensili) e del III trimestre (trimestrali, con maggiorazione 1%)",
-      "chi": "Titolari di partita IVA"
-    },
-    {
-      "data": "2026-11-16",
-      "cosa": "INPS: III rata dei contributi fissi sul minimale; INAIL: IV rata dell'autoliquidazione (se rateizzata)",
-      "chi": "Artigiani, commercianti e datori di lavoro"
-    },
-    {
-      "data": "2026-11-16",
-      "cosa": "Dichiarazioni per l'accesso alla riduzione degli oneri di sistema in bolletta",
-      "chi": "Imprese energivore e gasivore"
-    },
-    {
-      "data": "2026-11-25",
-      "cosa": "Elenchi Intrastat mensili di ottobre",
-      "chi": "Imprese con scambi UE"
-    },
-    {
-      "data": "2026-11-30",
-      "cosa": "Secondo o unico acconto 2026 di IRPEF, IRES, IRAP, cedolare secca e imposte sostitutive",
-      "chi": "Persone fisiche, società e imprese"
-    },
-    {
-      "data": "2026-11-30",
-      "cosa": "Comunicazione liquidazioni periodiche IVA (LIPE) e imposta di bollo sulle e-fatture del III trimestre",
-      "chi": "Titolari di partita IVA"
-    },
-    {
-      "data": "2026-11-30",
-      "cosa": "UNIEMENS: invio della denuncia delle retribuzioni di ottobre",
+      "data": "2026-12-07",
+      "cosa": "Decreto flussi 2027: chiusura alle ore 20 della precompilazione delle domande di nulla osta sul portale ALI",
       "chi": "Datori di lavoro"
     },
     {
-      "data": "2026-11-30",
-      "cosa": "Secondo acconto 2026 dei contributi INPS (artigiani, commercianti) e Gestione separata",
-      "chi": "Artigiani, commercianti e professionisti senza cassa"
+      "data": "2026-12-09",
+      "cosa": "Decreto flussi 2027: riapertura del portale ALI (fino al 13 dicembre, ore 20) per completare le domande impostate",
+      "chi": "Datori di lavoro"
+    },
+    {
+      "data": "2026-12-10",
+      "cosa": "Contratti di solidarietà industriali: termine per la presentazione delle domande",
+      "chi": "Imprese industriali"
+    },
+    {
+      "data": "2026-12-15",
+      "cosa": "Rottamazione quinquies dei tributi locali: termine per presentare la domanda (versamento entro il 28/02/2027)",
+      "chi": "Contribuenti con debiti verso enti locali"
+    },
+    {
+      "data": "2026-12-31",
+      "cosa": "Credito d'imposta carburante (gasolio, marzo-agosto 2026): ultimo giorno per la compensazione in F24",
+      "chi": "Imprese"
+    },
+    {
+      "data": "2026-12-31",
+      "cosa": "Iperammortamento: completamento degli investimenti e comunicazione al GSE",
+      "chi": "Imprese"
+    },
+    {
+      "data": "2026-12-31",
+      "cosa": "Public Country-by-Country Reporting: pubblicazione delle informazioni sull'esercizio 2025",
+      "chi": "Gruppi multinazionali"
+    },
+    {
+      "data": "2026-12-31",
+      "cosa": "Bonus mamme 2026: termine per la domanda INPS (entro il 31/01/2027 se il requisito si perfeziona a dicembre)",
+      "chi": "Lavoratrici madri"
+    },
+    {
+      "data": "2026-12-31",
+      "cosa": "Albo Autotrasportatori: versamento delle quote 2027",
+      "chi": "Imprese di autotrasporto"
     }
   ]
 }
