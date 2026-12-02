@@ -1,7 +1,7 @@
 {
   "mese": "Dicembre 2026",
-  "aggiornato": "2026-12-01",
-  "fonte": "Google Calendar dello Studio (da NT+ Lavoro / NT+ Fisco, EcNews); newsletter NT+ di dicembre non ancora disponibile",
+  "aggiornato": "2026-12-02",
+  "fonte": "Google Calendar dello Studio (da NT+ Lavoro / NT+ Fisco, EcNews) e scadenzari fiscali di dicembre 2026",
   "voci": [
     {
       "data": "2026-12-01",
@@ -19,6 +19,11 @@
       "chi": "Datori di lavoro"
     },
     {
+      "data": "2026-12-07",
+      "cosa": "Rottamazione-quater: ultimo giorno utile (con la tolleranza dei 5 giorni) per la quattordicesima rata scaduta il 30 novembre",
+      "chi": "Contribuenti con definizione agevolata"
+    },
+    {
       "data": "2026-12-09",
       "cosa": "Decreto flussi 2027: riapertura del portale ALI (fino al 13 dicembre, ore 20) per completare le domande impostate",
       "chi": "Datori di lavoro"
@@ -32,6 +37,41 @@
       "data": "2026-12-15",
       "cosa": "Rottamazione quinquies dei tributi locali: termine per presentare la domanda (versamento entro il 28/02/2027)",
       "chi": "Contribuenti con debiti verso enti locali"
+    },
+    {
+      "data": "2026-12-15",
+      "cosa": "Fatture differite di novembre",
+      "chi": "Imprese e professionisti"
+    },
+    {
+      "data": "2026-12-16",
+      "cosa": "F24: ritenute su lavoro dipendente e autonomo, contributi INPS dei dipendenti e Gestione separata (novembre)",
+      "chi": "Datori di lavoro e sostituti d'imposta"
+    },
+    {
+      "data": "2026-12-16",
+      "cosa": "IVA di novembre: liquidazione e versamento",
+      "chi": "Titolari di partita IVA con liquidazione mensile"
+    },
+    {
+      "data": "2026-12-16",
+      "cosa": "Saldo IMU 2026 (seconda rata)",
+      "chi": "Proprietari di immobili"
+    },
+    {
+      "data": "2026-12-16",
+      "cosa": "Acconto dell'imposta sostitutiva sulla rivalutazione del TFR",
+      "chi": "Datori di lavoro"
+    },
+    {
+      "data": "2026-12-28",
+      "cosa": "Acconto IVA 2026 (il 27 dicembre cade di domenica)",
+      "chi": "Titolari di partita IVA"
+    },
+    {
+      "data": "2026-12-28",
+      "cosa": "Elenchi Intrastat mensili di novembre",
+      "chi": "Imprese con scambi UE"
     },
     {
       "data": "2026-12-31",
@@ -57,6 +97,11 @@
       "data": "2026-12-31",
       "cosa": "Albo Autotrasportatori: versamento delle quote 2027",
       "chi": "Imprese di autotrasporto"
+    },
+    {
+      "data": "2026-12-31",
+      "cosa": "UNIEMENS: denuncia delle retribuzioni di novembre",
+      "chi": "Datori di lavoro"
     }
   ]
 }
