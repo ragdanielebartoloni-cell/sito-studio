@@ -1,107 +1,52 @@
 {
-  "mese": "Dicembre 2026",
-  "aggiornato": "2026-12-02",
-  "fonte": "Google Calendar dello Studio (da NT+ Lavoro / NT+ Fisco, EcNews) e scadenzari fiscali di dicembre 2026",
+  "mese": "Gennaio 2027",
+  "aggiornato": "2027-01-01",
+  "fonte": "Google Calendar dello Studio (da NT+ Fisco / NT+ Lavoro, Il Sole 24 Ore, scadenzari online); newsletter NT+ Lavoro del 30/12/2026 consultata come controllo (nessuna scadenza aggiuntiva)",
   "voci": [
     {
-      "data": "2026-12-01",
-      "cosa": "SIISL: dal 1° dicembre gli sgravi contributivi spettano solo con la posizione pubblicata sulla piattaforma",
-      "chi": "Datori di lavoro"
-    },
-    {
-      "data": "2026-12-02",
-      "cosa": "Credito d'imposta ZES agricola: conferma degli investimenti",
-      "chi": "Imprese agricole"
-    },
-    {
-      "data": "2026-12-07",
-      "cosa": "Decreto flussi 2027: chiusura alle ore 20 della precompilazione delle domande di nulla osta sul portale ALI",
-      "chi": "Datori di lavoro"
-    },
-    {
-      "data": "2026-12-07",
-      "cosa": "Rottamazione-quater: ultimo giorno utile (con la tolleranza dei 5 giorni) per la quattordicesima rata scaduta il 30 novembre",
-      "chi": "Contribuenti con definizione agevolata"
-    },
-    {
-      "data": "2026-12-09",
-      "cosa": "Decreto flussi 2027: riapertura del portale ALI (fino al 13 dicembre, ore 20) per completare le domande impostate",
-      "chi": "Datori di lavoro"
-    },
-    {
-      "data": "2026-12-10",
-      "cosa": "Contratti di solidarietà industriali: termine per la presentazione delle domande",
-      "chi": "Imprese industriali"
-    },
-    {
-      "data": "2026-12-15",
-      "cosa": "Rottamazione quinquies dei tributi locali: termine per presentare la domanda (versamento entro il 28/02/2027)",
-      "chi": "Contribuenti con debiti verso enti locali"
-    },
-    {
-      "data": "2026-12-15",
-      "cosa": "Fatture differite di novembre",
-      "chi": "Imprese e professionisti"
-    },
-    {
-      "data": "2026-12-16",
-      "cosa": "F24: ritenute su lavoro dipendente e autonomo, contributi INPS dei dipendenti e Gestione separata (novembre)",
-      "chi": "Datori di lavoro e sostituti d'imposta"
-    },
-    {
-      "data": "2026-12-16",
-      "cosa": "IVA di novembre: liquidazione e versamento",
-      "chi": "Titolari di partita IVA con liquidazione mensile"
-    },
-    {
-      "data": "2026-12-16",
-      "cosa": "Saldo IMU 2026 (seconda rata)",
-      "chi": "Proprietari di immobili"
-    },
-    {
-      "data": "2026-12-16",
-      "cosa": "Acconto dell'imposta sostitutiva sulla rivalutazione del TFR",
-      "chi": "Datori di lavoro"
-    },
-    {
-      "data": "2026-12-28",
-      "cosa": "Acconto IVA 2026 (il 27 dicembre cade di domenica)",
+      "data": "2027-01-01",
+      "cosa": "Testo unico IVA in vigore: aggiornare modelli di fattura, gestionali e registri con i nuovi riferimenti normativi",
       "chi": "Titolari di partita IVA"
     },
     {
-      "data": "2026-12-28",
-      "cosa": "Elenchi Intrastat mensili di novembre",
-      "chi": "Imprese con scambi UE"
+      "data": "2027-01-01",
+      "cosa": "Sanatoria liti pendenti: ultimo giorno per la notifica del ricorso introduttivo",
+      "chi": "Contribuenti con controversie tributarie"
     },
     {
-      "data": "2026-12-31",
-      "cosa": "Credito d'imposta carburante (gasolio, marzo-agosto 2026): ultimo giorno per la compensazione in F24",
-      "chi": "Imprese"
-    },
-    {
-      "data": "2026-12-31",
-      "cosa": "Iperammortamento: completamento degli investimenti e comunicazione al GSE",
-      "chi": "Imprese"
-    },
-    {
-      "data": "2026-12-31",
-      "cosa": "Public Country-by-Country Reporting: pubblicazione delle informazioni sull'esercizio 2025",
-      "chi": "Gruppi multinazionali"
-    },
-    {
-      "data": "2026-12-31",
-      "cosa": "Bonus mamme 2026: termine per la domanda INPS (entro il 31/01/2027 se il requisito si perfeziona a dicembre)",
-      "chi": "Lavoratrici madri"
-    },
-    {
-      "data": "2026-12-31",
-      "cosa": "Albo Autotrasportatori: versamento delle quote 2027",
-      "chi": "Imprese di autotrasporto"
-    },
-    {
-      "data": "2026-12-31",
-      "cosa": "UNIEMENS: denuncia delle retribuzioni di novembre",
+      "data": "2027-01-01",
+      "cosa": "CCNL scaduti e non rinnovati: anticipo forfettario 50% Ipca-Nei (DL 62/2026), da verificare prima delle paghe di gennaio",
       "chi": "Datori di lavoro"
+    },
+    {
+      "data": "2027-01-11",
+      "cosa": "Contributi INPS colf e badanti: versamento del IV trimestre 2026",
+      "chi": "Famiglie datori di lavoro domestico"
+    },
+    {
+      "data": "2027-01-12",
+      "cosa": "Decreto flussi 2027: click day dalle ore 9 per le domande di nulla osta nel settore agricolo",
+      "chi": "Datori di lavoro agricoli"
+    },
+    {
+      "data": "2027-01-18",
+      "cosa": "F24: IVA mensile di dicembre, ritenute alla fonte e altri versamenti periodici",
+      "chi": "Titolari di partita IVA e sostituti d'imposta"
+    },
+    {
+      "data": "2027-01-18",
+      "cosa": "F24: contributi INPS sulle retribuzioni di dicembre e contributi Gestione separata",
+      "chi": "Datori di lavoro e committenti"
+    },
+    {
+      "data": "2027-01-25",
+      "cosa": "Elenchi Intrastat mensili relativi a dicembre 2026",
+      "chi": "Imprese con scambi intracomunitari"
+    },
+    {
+      "data": "2027-01-31",
+      "cosa": "ASD/SSD: aggiornamento dei dati nel Registro delle attività sportive dilettantistiche",
+      "chi": "Associazioni e società sportive dilettantistiche"
     }
   ]
 }
